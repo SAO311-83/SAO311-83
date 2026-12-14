@@ -2,7 +2,7 @@
 
 College of Engineering · University of Tehran
 
-My projects span communications, control systems, analog electronics, digital logic and software. I use MATLAB for signal processing, OrCAD and PSpice for circuit analysis, Verilog and SystemVerilog for FPGA design, and C and C++ for applications and games.
+My projects span embedded systems, communications, control systems, analog electronics, digital logic and software. I use MATLAB for signal processing, OrCAD and PSpice for circuit analysis, Verilog and SystemVerilog for FPGA design, and C and C++ for applications and games.
 
 ## Selected projects
 
@@ -20,6 +20,8 @@ My projects span communications, control systems, analog electronics, digital lo
 | [Hokm](https://github.com/SAO311-83/University-Projects/tree/main/Basic-Programming/Projects/02-Hokm) | Implemented a four-player card game in C with bots that consider their partner’s moves. |
 
 ## Coursework
+
+[Core-Based Embedded System Design · RISC-V and C++](https://github.com/SAO311-83/University-Projects/tree/main/Core-Based-Embedded-System-Design)
 
 [Object-Oriented Modeling of Digital Systems · C++ and SystemC](https://github.com/SAO311-83/University-Projects/tree/main/Object-Oriented-Modeling-of-Digital-Systems) &nbsp; / &nbsp; [Principles of Communication Systems · MATLAB](https://github.com/SAO311-83/University-Projects/tree/main/Communication-Systems)
 
