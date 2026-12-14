@@ -21,7 +21,7 @@ My projects span communications, control systems, analog electronics, digital lo
 
 ## Coursework
 
-[Principles of Communication Systems · MATLAB](https://github.com/SAO311-83/University-Projects/tree/main/Communication-Systems)
+[Object-Oriented Modeling of Digital Systems · C++ and SystemC](https://github.com/SAO311-83/University-Projects/tree/main/Object-Oriented-Modeling-of-Digital-Systems) &nbsp; / &nbsp; [Principles of Communication Systems · MATLAB](https://github.com/SAO311-83/University-Projects/tree/main/Communication-Systems)
 
 [Control Systems Lab · MATLAB and Simscape](https://github.com/SAO311-83/University-Projects/tree/main/Control-Systems-Lab) &nbsp; / &nbsp; [Linear Control Systems · MATLAB and Simulink](https://github.com/SAO311-83/University-Projects/tree/main/Linear-Control-Systems)
 
