@@ -2,12 +2,13 @@
 
 College of Engineering · University of Tehran
 
-My coursework connects digital hardware and software. I use SystemVerilog to explore how circuits process data, and C and C++ to build applications and games.
+My projects span analog electronics, digital logic and software. I use OrCAD and PSpice for circuit analysis, SystemVerilog for digital design, and C and C++ for applications and games.
 
 ## Selected projects
 
 | Project | What I worked on |
 | --- | --- |
+| [Three-stage BJT amplifier](https://github.com/SAO311-83/University-Projects/tree/main/Electronics-I/03-Three-Stage-Amplifier) | Designed a transistor amplifier and compared hand calculations with PSpice plots for gain, resistance and signal swing. |
 | [8-bit restoring divider](https://github.com/SAO311-83/University-Projects/tree/main/Logic-Circuits/05-Restoring-Divider) | Designed a datapath and a four-state controller for iterative division in SystemVerilog. |
 | [UTrello](https://github.com/SAO311-83/University-Projects/tree/main/Advanced-Programming/06-UTrello) | Extended a C++ command-line calendar with recurring events, invitations, and a web interface. |
 | [Exam generator](https://github.com/SAO311-83/University-Projects/tree/main/Advanced-Programming/04-Exam-Generator) | Used answer history to give more practice to questions a student misses. |
@@ -16,6 +17,8 @@ My coursework connects digital hardware and software. I use SystemVerilog to exp
 
 ## Coursework
 
-[Logic Circuits · SystemVerilog](https://github.com/SAO311-83/University-Projects/tree/main/Logic-Circuits) &nbsp; / &nbsp; [Advanced Programming · C++](https://github.com/SAO311-83/University-Projects/tree/main/Advanced-Programming) &nbsp; / &nbsp; [Basic Programming · C](https://github.com/SAO311-83/University-Projects/tree/main/Basic-Programming)
+[Electronics I · OrCAD and PSpice](https://github.com/SAO311-83/University-Projects/tree/main/Electronics-I) &nbsp; / &nbsp; [Logic Circuits · SystemVerilog](https://github.com/SAO311-83/University-Projects/tree/main/Logic-Circuits)
+
+[Advanced Programming · C++](https://github.com/SAO311-83/University-Projects/tree/main/Advanced-Programming) &nbsp; / &nbsp; [Basic Programming · C](https://github.com/SAO311-83/University-Projects/tree/main/Basic-Programming)
 
 [Browse all university projects, homework, and labs →](https://github.com/SAO311-83/University-Projects)
