@@ -2,12 +2,13 @@
 
 College of Engineering · University of Tehran
 
-My projects span analog electronics, digital logic and software. I use OrCAD and PSpice for circuit analysis, SystemVerilog for digital design, and C and C++ for applications and games.
+My projects span analog electronics, digital logic and software. I use OrCAD and PSpice for circuit analysis, Verilog and SystemVerilog for FPGA design, and C and C++ for applications and games.
 
 ## Selected projects
 
 | Project | What I worked on |
 | --- | --- |
+| [Serial and parallel FIR filters](https://github.com/SAO311-83/University-Projects/tree/main/FPGA-Lab/03-FIR-Architectures) | Compared two 64-tap audio filters with my lab team, measuring the FPGA resources needed for higher throughput. |
 | [101 sequence detector](https://github.com/SAO311-83/University-Projects/tree/main/Digital-Electronics/04-Sequence-Detector) | Built a transistor-level detector for overlapping bit patterns and studied register timing in HSPICE. |
 | [Three-stage BJT amplifier](https://github.com/SAO311-83/University-Projects/tree/main/Electronics-I/03-Three-Stage-Amplifier) | Designed a transistor amplifier and compared hand calculations with PSpice plots for gain, resistance and signal swing. |
 | [8-bit restoring divider](https://github.com/SAO311-83/University-Projects/tree/main/Logic-Circuits/05-Restoring-Divider) | Designed a datapath and a four-state controller for iterative division in SystemVerilog. |
@@ -18,7 +19,7 @@ My projects span analog electronics, digital logic and software. I use OrCAD and
 
 ## Coursework
 
-[Digital Electronics · HSPICE, S-Edit and L-Edit](https://github.com/SAO311-83/University-Projects/tree/main/Digital-Electronics)
+[FPGA Lab · Verilog and MATLAB](https://github.com/SAO311-83/University-Projects/tree/main/FPGA-Lab) &nbsp; / &nbsp; [Digital Electronics · HSPICE, S-Edit and L-Edit](https://github.com/SAO311-83/University-Projects/tree/main/Digital-Electronics)
 
 [Electronics I · OrCAD and PSpice](https://github.com/SAO311-83/University-Projects/tree/main/Electronics-I) &nbsp; / &nbsp; [Logic Circuits · SystemVerilog](https://github.com/SAO311-83/University-Projects/tree/main/Logic-Circuits)
 
