@@ -8,6 +8,7 @@ My projects span analog electronics, digital logic and software. I use OrCAD and
 
 | Project | What I worked on |
 | --- | --- |
+| [101 sequence detector](https://github.com/SAO311-83/University-Projects/tree/main/Digital-Electronics/04-Sequence-Detector) | Built a transistor-level detector for overlapping bit patterns and studied register timing in HSPICE. |
 | [Three-stage BJT amplifier](https://github.com/SAO311-83/University-Projects/tree/main/Electronics-I/03-Three-Stage-Amplifier) | Designed a transistor amplifier and compared hand calculations with PSpice plots for gain, resistance and signal swing. |
 | [8-bit restoring divider](https://github.com/SAO311-83/University-Projects/tree/main/Logic-Circuits/05-Restoring-Divider) | Designed a datapath and a four-state controller for iterative division in SystemVerilog. |
 | [UTrello](https://github.com/SAO311-83/University-Projects/tree/main/Advanced-Programming/06-UTrello) | Extended a C++ command-line calendar with recurring events, invitations, and a web interface. |
@@ -16,6 +17,8 @@ My projects span analog electronics, digital logic and software. I use OrCAD and
 | [Hokm](https://github.com/SAO311-83/University-Projects/tree/main/Basic-Programming/Projects/02-Hokm) | Implemented a four-player card game in C with bots that consider their partner’s moves. |
 
 ## Coursework
+
+[Digital Electronics · HSPICE, S-Edit and L-Edit](https://github.com/SAO311-83/University-Projects/tree/main/Digital-Electronics)
 
 [Electronics I · OrCAD and PSpice](https://github.com/SAO311-83/University-Projects/tree/main/Electronics-I) &nbsp; / &nbsp; [Logic Circuits · SystemVerilog](https://github.com/SAO311-83/University-Projects/tree/main/Logic-Circuits)
 
