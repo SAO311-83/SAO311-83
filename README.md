@@ -2,12 +2,13 @@
 
 College of Engineering · University of Tehran
 
-My projects span control systems, analog electronics, digital logic and software. I use OrCAD and PSpice for circuit analysis, Verilog and SystemVerilog for FPGA design, and C and C++ for applications and games.
+My projects span communications, control systems, analog electronics, digital logic and software. I use MATLAB for signal processing, OrCAD and PSpice for circuit analysis, Verilog and SystemVerilog for FPGA design, and C and C++ for applications and games.
 
 ## Selected projects
 
 | Project | What I worked on |
 | --- | --- |
+| [Audio modulation and recovery](https://github.com/SAO311-83/University-Projects/tree/main/Communication-Systems/01-Analog-Modulation) | Compared six modulation schemes using recorded audio and measured how closely each receiver reproduced the input. |
 | [Feedback controller design](https://github.com/SAO311-83/University-Projects/tree/main/Linear-Control-Systems/06-Stability-and-Controller-Design) | Worked with a teammate to design lag and lead controllers for the same system and compare the step responses. |
 | [Serial and parallel FIR filters](https://github.com/SAO311-83/University-Projects/tree/main/FPGA-Lab/03-FIR-Architectures) | Compared two 64-tap audio filters with my lab team, measuring the FPGA resources needed for higher throughput. |
 | [101 sequence detector](https://github.com/SAO311-83/University-Projects/tree/main/Digital-Electronics/04-Sequence-Detector) | Built a transistor-level detector for overlapping bit patterns and studied register timing in HSPICE. |
@@ -19,6 +20,8 @@ My projects span control systems, analog electronics, digital logic and software
 | [Hokm](https://github.com/SAO311-83/University-Projects/tree/main/Basic-Programming/Projects/02-Hokm) | Implemented a four-player card game in C with bots that consider their partner’s moves. |
 
 ## Coursework
+
+[Principles of Communication Systems · MATLAB](https://github.com/SAO311-83/University-Projects/tree/main/Communication-Systems)
 
 [Control Systems Lab · MATLAB and Simscape](https://github.com/SAO311-83/University-Projects/tree/main/Control-Systems-Lab) &nbsp; / &nbsp; [Linear Control Systems · MATLAB and Simulink](https://github.com/SAO311-83/University-Projects/tree/main/Linear-Control-Systems)
 
