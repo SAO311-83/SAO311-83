@@ -20,7 +20,7 @@ My projects span control systems, analog electronics, digital logic and software
 
 ## Coursework
 
-[Linear Control Systems · MATLAB and Simulink](https://github.com/SAO311-83/University-Projects/tree/main/Linear-Control-Systems)
+[Control Systems Lab · MATLAB and Simscape](https://github.com/SAO311-83/University-Projects/tree/main/Control-Systems-Lab) &nbsp; / &nbsp; [Linear Control Systems · MATLAB and Simulink](https://github.com/SAO311-83/University-Projects/tree/main/Linear-Control-Systems)
 
 [FPGA Lab · Verilog and MATLAB](https://github.com/SAO311-83/University-Projects/tree/main/FPGA-Lab) &nbsp; / &nbsp; [Digital Electronics · HSPICE, S-Edit and L-Edit](https://github.com/SAO311-83/University-Projects/tree/main/Digital-Electronics)
 
