@@ -2,12 +2,13 @@
 
 College of Engineering · University of Tehran
 
-My projects span embedded systems, communications, control systems, analog electronics, digital logic and software. I use MATLAB for signal processing, OrCAD and PSpice for circuit analysis, Verilog and SystemVerilog for FPGA design, and C and C++ for applications and games.
+My projects span artificial intelligence, embedded systems, communications, control systems, analog electronics, digital logic and software. I use Python and PyTorch for machine learning, MATLAB for signal processing, OrCAD and PSpice for circuit analysis, Verilog and SystemVerilog for FPGA design, and C and C++ for applications and games.
 
 ## Selected projects
 
 | Project | What I worked on |
 | --- | --- |
+| [MountainCar with Q-learning](https://github.com/SAO311-83/University-Projects/tree/main/Artificial-Intelligence/03-MountainCar-Q-Learning) | Trained an agent to build momentum on a hill and compared how exploration and reward choices affected learning. |
 | [Audio modulation and recovery](https://github.com/SAO311-83/University-Projects/tree/main/Communication-Systems/01-Analog-Modulation) | Compared six modulation schemes using recorded audio and measured how closely each receiver reproduced the input. |
 | [Feedback controller design](https://github.com/SAO311-83/University-Projects/tree/main/Linear-Control-Systems/06-Stability-and-Controller-Design) | Worked with a teammate to design lag and lead controllers for the same system and compare the step responses. |
 | [Serial and parallel FIR filters](https://github.com/SAO311-83/University-Projects/tree/main/FPGA-Lab/03-FIR-Architectures) | Compared two 64-tap audio filters with my lab team, measuring the FPGA resources needed for higher throughput. |
@@ -21,7 +22,7 @@ My projects span embedded systems, communications, control systems, analog elect
 
 ## Coursework
 
-[Core-Based Embedded System Design · RISC-V and C++](https://github.com/SAO311-83/University-Projects/tree/main/Core-Based-Embedded-System-Design)
+[Artificial Intelligence · Python and PyTorch](https://github.com/SAO311-83/University-Projects/tree/main/Artificial-Intelligence) &nbsp; / &nbsp; [Core-Based Embedded System Design · RISC-V and C++](https://github.com/SAO311-83/University-Projects/tree/main/Core-Based-Embedded-System-Design)
 
 [Object-Oriented Modeling of Digital Systems · C++ and SystemC](https://github.com/SAO311-83/University-Projects/tree/main/Object-Oriented-Modeling-of-Digital-Systems) &nbsp; / &nbsp; [Principles of Communication Systems · MATLAB](https://github.com/SAO311-83/University-Projects/tree/main/Communication-Systems)
 
