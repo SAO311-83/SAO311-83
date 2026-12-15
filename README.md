@@ -8,6 +8,7 @@ My projects span artificial intelligence, embedded systems, communications, cont
 
 | Project | What I worked on |
 | --- | --- |
+| [Bit-serial and zero-skip accelerators](https://github.com/SAO311-83/University-Projects/tree/main/Hardware-for-AI/10-Bit-Serial-and-Zero-Skip-Accelerators) | Compared three RTL architectures with cocotb. With 32 processing elements, skipping zero bits cut simulated latency from 9.73 to 6.65 µs on the benchmark input. |
 | [MountainCar with Q-learning](https://github.com/SAO311-83/University-Projects/tree/main/Artificial-Intelligence/03-MountainCar-Q-Learning) | Trained an agent to build momentum on a hill and compared how exploration and reward choices affected learning. |
 | [Audio modulation and recovery](https://github.com/SAO311-83/University-Projects/tree/main/Communication-Systems/01-Analog-Modulation) | Compared six modulation schemes using recorded audio and measured how closely each receiver reproduced the input. |
 | [Feedback controller design](https://github.com/SAO311-83/University-Projects/tree/main/Linear-Control-Systems/06-Stability-and-Controller-Design) | Worked with a teammate to design lag and lead controllers for the same system and compare the step responses. |
@@ -21,6 +22,8 @@ My projects span artificial intelligence, embedded systems, communications, cont
 | [Hokm](https://github.com/SAO311-83/University-Projects/tree/main/Basic-Programming/Projects/02-Hokm) | Implemented a four-player card game in C with bots that consider their partner’s moves. |
 
 ## Coursework
+
+[Hardware Design for Artificial Intelligence Applications · Verilog, cocotb and PyTorch](https://github.com/SAO311-83/University-Projects/tree/main/Hardware-for-AI)
 
 [Artificial Intelligence · Python and PyTorch](https://github.com/SAO311-83/University-Projects/tree/main/Artificial-Intelligence) &nbsp; / &nbsp; [Core-Based Embedded System Design · RISC-V and C++](https://github.com/SAO311-83/University-Projects/tree/main/Core-Based-Embedded-System-Design)
 
